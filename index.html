@@ -19,6 +19,7 @@
  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"14:00"},
   {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"16:30","closes":"20:00"},
   {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"14:00"}],
+ "specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-21","validThrough":"2027-01-03","opens":"00:00","closes":"00:00"}],
  "sameAs":["https://www.instagram.com/ayd.informaticas/"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -476,6 +477,49 @@ footer b{color:#fff}
 .pm-note{font-size:13px;color:var(--muted);text-align:center}
 @media (max-width:720px){.pm-card{grid-template-columns:1fr}.pm-gal{border-right:0;border-bottom:1px solid var(--line)}.pm-main{aspect-ratio:4/3}}
 
+.holiday{background:#E0335A;color:#fff;font-weight:700;font-size:14.5px;display:flex;gap:10px;align-items:center;justify-content:center;padding:10px 16px;text-align:center;line-height:1.35}
+.holiday[hidden]{display:none}
+.holiday .ico{width:18px;height:18px;flex:none}
+.hours-note{display:block;margin-top:6px;color:#C2185B!important;font-weight:700}
+
+/* Navidad */
+.banner-xmas::after{background:linear-gradient(270deg, rgba(10,27,51,.94) 0%, rgba(10,27,51,.78) 40%, rgba(10,27,51,.12) 68%, rgba(10,27,51,0) 100%), linear-gradient(0deg, rgba(10,27,51,.45), transparent 30%)!important}
+.banner-xmas .banner-in{display:flex;flex-direction:column;align-items:flex-end}
+.banner-xmas .banner-in > *{width:min(560px,100%)}
+@media (max-width:760px){.banner-xmas .banner-in{align-items:stretch}.banner-xmas::after{background:linear-gradient(180deg, rgba(10,27,51,.05) 0%, rgba(10,27,51,.55) 40%, rgba(10,27,51,.95) 72%)!important}.banner-xmas{--pos:12% 40%!important}}
+.banner-xmas::before{filter:brightness(1.08) saturate(1.1)}
+.snow{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.banner-xmas .banner-in{position:relative;z-index:1}
+.banner-xmas .tag{background:linear-gradient(135deg,#E0335A,#B3123A)}
+.xmas-perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.xmas-perks span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);font-weight:600;font-size:14.5px}
+.xmas-perks .ico{width:18px;height:18px;color:#F6C453}
+.xmas-perks b{color:#F6C453}
+.btn-gold{background:linear-gradient(135deg,#F6C453,#E9A93A);color:#2A1A00}
+.btn-gold:hover{filter:brightness(1.05)}
+.gift-tag{position:absolute;left:6%;bottom:12%;z-index:2;width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#FF5A7E,#C8143E);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 40px -12px rgba(200,20,62,.7),0 0 0 6px rgba(255,255,255,.18);transform:rotate(-8deg);animation:swing 3.5s ease-in-out infinite}
+.gift-tag b{font-family:var(--display);font-size:46px;line-height:1}
+.gift-tag small{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+@keyframes swing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(4deg) translateY(-4px)}}
+@media (max-width:760px){.gift-tag{width:96px;height:96px;left:auto;right:16px;top:16px;bottom:auto}.gift-tag b{font-size:34px}}
+.tiers-sec{background:linear-gradient(180deg,#FFF6F0 0%,var(--bg) 100%)}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.tier{position:relative;overflow:hidden;text-align:left;border:0;cursor:pointer;border-radius:18px;padding:0;background:var(--navy);color:#fff;font-family:var(--body);display:flex;flex-direction:column;box-shadow:0 18px 36px -22px rgba(10,27,51,.6);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.tier:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 44px -20px rgba(200,20,62,.45)}
+.tier-ribbon{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - 7px),#E0335A calc(50% - 7px),#E0335A calc(50% + 7px),transparent calc(50% + 7px));opacity:.85;z-index:1;height:150px;background:linear-gradient(90deg,transparent calc(50% - 3px),#E0335A calc(50% - 3px),#E0335A calc(50% + 3px),transparent calc(50% + 3px))}
+.tier-fotos{height:150px;display:grid;grid-template-columns:repeat(3,1fr);background:#0b0b0d}
+.tier-fotos img{width:100%;height:150px;object-fit:contain;padding:8px;transition:transform .4s}
+.tier:hover .tier-fotos img{transform:scale(1.08)}
+.tier-txt{display:flex;flex-direction:column;gap:3px;padding:16px 18px 18px;position:relative}
+.tier-txt::before{content:"";position:absolute;top:-14px;left:50%;width:28px;height:28px;margin-left:-14px;border-radius:50%;background:#F6C453;box-shadow:0 0 0 4px var(--navy)}
+.tier-txt b{font-family:var(--display);font-size:22px;color:#F6C453;margin-top:6px}
+.tier-txt small{color:#C4D2E8;font-size:14px}
+.tier-txt em{font-style:normal;font-weight:700;font-size:13.5px;margin-top:8px;display:inline-flex;gap:6px;align-items:center}
+.tier-txt em .ico{width:15px;height:15px}
+.chip-gift{background:#E0335A!important;border-color:#E0335A!important;color:#fff!important}
+.promo-xmas{background:linear-gradient(270deg,#0A1B33 0%,rgba(10,27,51,.9) 50%,rgba(10,27,51,.1) 78%,rgba(10,27,51,0) 100%),url('img/navidad.jpg') 0% 38%/cover;padding-left:max(34px,40%);min-height:230px}
+@media (max-width:720px){.promo-xmas{padding-left:26px;padding-top:150px;background:linear-gradient(180deg,rgba(10,27,51,0) 0%,rgba(10,27,51,.85) 45%,#0A1B33 70%),url('img/navidad.jpg') 0% 30%/cover}}
+.promo-xmas::after{content:none}
 /* ================= MOVIMIENTO ================= */
 /* Aparición al bajar */
 .rv{opacity:0}
@@ -549,6 +593,7 @@ header.scrolled{box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
 </head>
 <body>
 
+<div class="holiday" id="holiday" hidden><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span id="holiday-txt"></span></div>
 <header>
   <div class="wrap bar">
     <a href="#inicio" class="brand" aria-label="AyD Reparaciones, inicio"><img class="logo-img" src="logo/ayd-logo-blanco.svg" alt="AyD Reparaciones" width="92" height="53"></a>
@@ -646,13 +691,13 @@ header.scrolled{box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
 
   <section style="padding-top:0">
     <div class="wrap">
-      <div class="promo">
+      <div class="promo promo-xmas">
         <div>
-          <span class="tag">Black Friday</span>
-          <h2>Black Friday en AyD</h2>
-          <p>Ofertas en tienda y en Instagram durante todo noviembre.</p>
+          <span class="tag">Navidad</span>
+          <h2>Ofertas de Navidad en AyD</h2>
+          <p>Ideas para regalar tecnología: auriculares, altavoces, baterías y más. Regalos desde 10&nbsp;€.</p>
         </div>
-        <a class="btn btn-blue" href="#ofertas">Ver ofertas
+        <a class="btn btn-gold" href="#ofertas">Ver ofertas
           <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
@@ -813,18 +858,36 @@ header.scrolled{box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
 <!-- ============ OFERTAS ============ -->
 <div class="view" id="v-ofertas">
   <div class="banner banner-tall banner-xmas" style="--img:url('img/navidad.jpg');--pos:50% 40%">
+    <canvas class="snow" aria-hidden="true"></canvas>
     <div class="wrap banner-in">
-      <div class="eyebrow"><span class="tag">Black Friday 2026</span></div>
-      <h1>Black Friday en AyD</h1>
-      <p>Durante noviembre publicamos ofertas en Instagram. Pregunta por ellas en tienda o por WhatsApp y te lo reservamos.</p>
-      <div class="countdown" id="countdown" aria-label="Tiempo restante"></div>
-      <div class="banner-actions"><a class="btn btn-wa js-wa" data-msg="Hola, quiero información sobre las ofertas de Black Friday." href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Reservar por WhatsApp</a></div>
+      <div class="eyebrow"><span class="tag">Navidad 2026</span></div>
+      <h1>Regala tecnología esta&nbsp;Navidad</h1>
+      <p>Auriculares, altavoces, baterías, cargadores, tablets y portátiles. Te lo reservamos por WhatsApp y lo recoges en tienda.</p>
+      <div class="xmas-perks">
+        <span><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13M12 8c-2-4-6-4-6-1.5S10 8 12 8zM12 8c2-4 6-4 6-1.5S14 8 12 8z"/></svg>Regalos desde <b id="xmas-min"></b></span>
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Reserva por WhatsApp</span>
+        <span><svg class="ico" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M9 20v-6h6v6"/></svg>Recógelo hasta el sábado 19</span>
+      </div>
+      <div class="banner-actions">
+        <a class="btn btn-gold" href="#" onclick="event.preventDefault();document.getElementById('regalos-precio').scrollIntoView({behavior:'smooth'})"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13M12 8c-2-4-6-4-6-1.5S10 8 12 8zM12 8c2-4 6-4 6-1.5S14 8 12 8z"/></svg>Ver regalos por precio</a>
+        <a class="btn btn-wa js-wa" data-msg="Hola, quiero información sobre las ofertas de Navidad." href="#"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Reservar por WhatsApp</a>
+      </div>
     </div>
+    <div class="gift-tag" aria-hidden="true"><small>Último día</small><b>19</b><small>diciembre</small></div>
   </div>
+
+  <section id="regalos-precio" class="tiers-sec">
+    <div class="wrap">
+      <div class="eyebrow">Regalos por precio</div>
+      <h2 class="h2">Encuentra el regalo según tu presupuesto</h2>
+      <div class="tiers" id="tiers"></div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
-      <div class="eyebrow">Destacados</div>
-      <h2 class="h2">Lo más buscado en tienda</h2>
+      <div class="eyebrow">Ideas para regalar</div>
+      <h2 class="h2">Los más regalados</h2>
       <p class="lead">Las ofertas del momento las publicamos en <a class="js-ig" href="#" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">@ayd.informaticas</a>.</p>
       <div class="offers" id="offers"></div>
     </div>
@@ -915,9 +978,12 @@ const TIENDA = {
   email: "aydinformaticas@gmail.com",
   direccion: "Calle Sebastián Herrera, 25, 28012 Madrid",
   horario: ["Lunes a viernes: 10:00–14:00 y 16:30–20:00", "Sábados: 10:00–14:00", "Domingos: cerrado"],
-  finOfertas: "2026-11-30T23:59:59"
+  finOfertas: "2026-12-19T14:00:00",
+  // Cierre por vacaciones: el aviso se muestra hasta que termina "cierreHasta"
+  cierreDesde: "2026-12-21", cierreHasta: "2027-01-03", cierreTexto: "Cerramos por vacaciones del 21 de diciembre al 3 de enero. Volvemos el lunes 4 de enero."
 };
 
+function cierreActivo(){ const fin=new Date(TIENDA.cierreHasta+"T23:59:59"); return new Date()<=fin; }
 const CATEGORIAS = [
   {id:"audio",       nombre:"Audio",                icono:"headphones"},
   {id:"baterias",    nombre:"Baterías externas",    icono:"battery"},
@@ -1050,10 +1116,10 @@ const SERVICIOS = [
 // OFERTAS: pon la foto del producto (img, la misma que en PRODUCTOS) y su precio.
 // "antes" es opcional: si lo pones, sale el precio tachado y el % de descuento.
 const OFERTAS = [
-  {etiqueta:"Destacado", img:"haidiko", nombre:"Tablet Haidiko HK17 Pro Max 10,1\"", ahora:120},
-  {etiqueta:"Destacado", img:"mp066",   nombre:"Batería externa 50.000 mAh con luz",  ahora:45},
-  {etiqueta:"Destacado", img:"bass19",  nombre:"Altavoz Bluetooth Heavy Bass BASS-19", ahora:25},
-  {etiqueta:"Destacado", img:"ngs",     nombre:"Cargador NGS ERA 45 W",               ahora:15}
+  {etiqueta:"Idea regalo", img:"haidiko", nombre:"Tablet Haidiko HK17 Pro Max 10,1\"", ahora:120},
+  {etiqueta:"Idea regalo", img:"mp066",   nombre:"Batería externa 50.000 mAh con luz",  ahora:45},
+  {etiqueta:"Idea regalo", img:"bass19",  nombre:"Altavoz Bluetooth Heavy Bass BASS-19", ahora:25},
+  {etiqueta:"Idea regalo", img:"ngs",     nombre:"Cargador NGS ERA 45 W",               ahora:15}
 ];
 
 /* ======================================================
@@ -1098,7 +1164,7 @@ document.querySelectorAll(".js-info").forEach(el=>{
       <div><b>Calle Sebastián Herrera, 25</b><span>28012 Madrid · Barrio de Embajadores</span></div></div>
     <div class="info-row">
       <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
-      <div><b>Horario</b>${TIENDA.horario.map(h=>`<span style="display:block">${h}</span>`).join("")}</div></div>
+      <div><b>Horario</b>${TIENDA.horario.map(h=>`<span style="display:block">${h}</span>`).join("")}${cierreActivo()?`<span class="hours-note">${TIENDA.cierreTexto}</span>`:""}</div></div>
     <div class="info-row">
       <svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
       <div><b>${TIENDA.telefonoVisible}</b><span>WhatsApp para presupuestos</span></div></div>
@@ -1127,7 +1193,7 @@ document.getElementById("home-cats").innerHTML = CATEGORIAS.map(c=>{
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{filtro=b.dataset.go;renderShop();location.hash="tienda"}));
 
 // Tienda
-let filtro = "todo";
+let filtro = "todo"; let rango = null;
 const chipsEl = document.getElementById("chips"), gridEl = document.getElementById("grid"), qEl = document.getElementById("q");
 function renderShop(){
   const q = qEl.value.trim().toLowerCase();
@@ -1135,8 +1201,9 @@ function renderShop(){
     const n = c.id==="todo" ? PRODUCTOS.length : PRODUCTOS.filter(p=>p.cat===c.id).length;
     return `<button class="chip" data-cat="${c.id}" aria-pressed="${filtro===c.id}">${c.nombre} <small>${n}</small></button>`;
   }).join("");
-  chipsEl.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{filtro=b.dataset.cat;renderShop()});
-  const list = PRODUCTOS.filter(p=>(filtro==="todo"||p.cat===filtro) && (!q || (p.nombre+" "+p.detalle+" "+(p.specs||[]).join(" ")).toLowerCase().includes(q)));
+  if (rango) chipsEl.insertAdjacentHTML("afterbegin", `<button class="chip chip-gift" id="chip-rango" aria-pressed="true">${rango.label} <small>✕</small></button>`);
+  chipsEl.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ if(b.id==="chip-rango"){ rango=null; } else { filtro=b.dataset.cat; } renderShop(); });
+  const list = PRODUCTOS.filter(p=>(filtro==="todo"||p.cat===filtro) && (!rango || (p.precio!=null && p.precio>rango.min && p.precio<=rango.max)) && (!q || (p.nombre+" "+p.detalle+" "+(p.specs||[]).join(" ")).toLowerCase().includes(q)));
   gridEl.innerHTML = list.length ? list.map(p=>{
     const c = CATEGORIAS.find(c=>c.id===p.cat);
     const i = PRODUCTOS.indexOf(p);
@@ -1196,15 +1263,7 @@ document.getElementById("offers").innerHTML = OFERTAS.map(o=>{
   </article>`;
 }).join("");
 
-// Cuenta atrás
-function tick(){
-  const el = document.getElementById("countdown");
-  let ms = new Date(TIENDA.finOfertas) - new Date();
-  if (ms < 0) ms = 0;
-  const d = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24, m = Math.floor(ms/6e4)%60;
-  el.innerHTML = [[d,"días"],[h,"horas"],[m,"min"]].map(([v,l])=>`<div><b>${String(v).padStart(2,"0")}</b><small>${l}</small></div>`).join("");
-}
-tick(); setInterval(tick, 30000);
+
 
 
 // ===== Ficha de producto =====
@@ -1235,7 +1294,7 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !modal.hidden) c
 
 // ===== Movimiento al bajar =====
 const REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-const SEL = ".more-stock > *,.banner-mid .banner-chip,.svc-group,.svc-free,.how-step,.faq-item,.final-cta,.quote-form > .q-opts,.quote-preview,.eyebrow,.h2,.lead,.pillar,.cat,.promo,.store figure,.feats li,.brands,.visit > *,.tab-hero img,.proc,.svc,.offer,.c-card,.prod,.chips,.search";
+const SEL = ".tier,.more-stock > *,.banner-mid .banner-chip,.svc-group,.svc-free,.how-step,.faq-item,.final-cta,.quote-form > .q-opts,.quote-preview,.eyebrow,.h2,.lead,.pillar,.cat,.promo,.store figure,.feats li,.brands,.visit > *,.tab-hero img,.proc,.svc,.offer,.c-card,.prod,.chips,.search";
 const io = ("IntersectionObserver" in window && !REDUCE) ? new IntersectionObserver(es=>{
   es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
 },{threshold:.12, rootMargin:"0px 0px -6% 0px"}) : null;
@@ -1297,6 +1356,52 @@ function parallax(){
   });
 }
 window.addEventListener("scroll",()=>requestAnimationFrame(parallax),{passive:true});
+
+// ===== Navidad: regalos por precio =====
+const TRAMOS = [
+  {min:0,  max:15,   label:"Hasta 15 €",   sub:"Detalles y amigos invisibles"},
+  {min:15, max:25,   label:"De 15 a 25 €", sub:"Altavoces, cargadores y ratones"},
+  {min:25, max:50,   label:"De 25 a 50 €", sub:"Baterías potentes y relojes"},
+  {min:50, max:9999, label:"Más de 50 €",  sub:"Tablets y grandes regalos"}
+];
+(function(){
+  const conPrecio = PRODUCTOS.filter(p=>p.precio!=null);
+  const minEl = document.getElementById("xmas-min");
+  if (minEl && conPrecio.length) minEl.textContent = eur(Math.min(...conPrecio.map(p=>p.precio)));
+  const el = document.getElementById("tiers"); if(!el) return;
+  el.innerHTML = TRAMOS.map((t,k)=>{
+    const ps = conPrecio.filter(p=>p.precio>t.min && p.precio<=t.max);
+    if(!ps.length) return "";
+    const fotos = ps.filter(p=>p.img).slice(0,3).map(p=>`<img src="img/p/${p.img}.jpg" alt="" loading="lazy">`).join("");
+    return `<button type="button" class="tier" data-k="${k}">
+      <span class="tier-ribbon" aria-hidden="true"></span>
+      <span class="tier-fotos">${fotos}</span>
+      <span class="tier-txt"><b>${t.label}</b><small>${t.sub}</small><em>${ps.length} ${ps.length===1?'regalo':'regalos'} · Ver ${ico("arrow")}</em></span>
+    </button>`;
+  }).join("");
+  el.querySelectorAll(".tier").forEach(b=>b.onclick=()=>{ rango=TRAMOS[+b.dataset.k]; filtro="todo"; qEl.value=""; location.hash="tienda"; renderShop(); });
+})();
+
+// Nieve suave sobre la foto de Navidad
+(function(){
+  if (REDUCE) return;
+  document.querySelectorAll("canvas.snow").forEach(cv=>{
+    const ctx=cv.getContext("2d"); let W,H,flakes=[];
+    const size=()=>{ W=cv.width=cv.offsetWidth; H=cv.height=cv.offsetHeight; flakes=Array.from({length:Math.round(W/9)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.6,s:Math.random()*.6+.25,d:Math.random()*.6-.3})); };
+    size(); addEventListener("resize",size);
+    (function loop(){
+      if (cv.offsetParent){ ctx.clearRect(0,0,W,H); ctx.fillStyle="rgba(255,255,255,.85)";
+        for(const f of flakes){ f.y+=f.s; f.x+=f.d+Math.sin(f.y/40)*.3; if(f.y>H){f.y=-4;f.x=Math.random()*W;} ctx.beginPath(); ctx.arc(f.x,f.y,f.r,0,6.283); ctx.fill(); } }
+      else if (!W) size();
+      requestAnimationFrame(loop);
+    })();
+    addEventListener("hashchange",()=>setTimeout(size,50));
+  });
+})();
+
+// Aviso de cierre por vacaciones
+if (cierreActivo()){ document.getElementById("holiday-txt").textContent=TIENDA.cierreTexto; document.getElementById("holiday").hidden=false; }
+
 // Pestañas
 const VISTAS = ["inicio","tienda","reparacion","ofertas","contacto"];
 function show(){
